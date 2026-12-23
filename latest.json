@@ -1,7 +1,7 @@
 {
- "version": "2.5",
+ "version": "2.6",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.5.zip",
- "checksum": "56ebb09d7780b71c531984fa99e716482d8e059c113626f43862e6780479f894",
- "notes": "Pulse from your fingertip, Calm one octave higher, updates with one tap, and a log for finding problems."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.6.zip",
+ "checksum": "b1874c1db11a798a4fbe13a8862abc1dafdde78444414ef9292d9950d41453a8",
+ "notes": "Fingertip pulse now uses the front camera, with the screen as the light. Rest a fingertip on the camera hole at the top."
 }
