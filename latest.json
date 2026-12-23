@@ -1,0 +1,7 @@
+{
+ "version": "2.5",
+ "shell": 1,
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.5.zip",
+ "checksum": "ad4e687e776d18d80c69841aff84bdf79db2ccfc5cf7815457de79c2240f54c7",
+ "notes": "This version adds updates with one tap, and a log for finding problems."
+}
