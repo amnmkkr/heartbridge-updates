@@ -1,7 +1,7 @@
 {
- "version": "2.8",
+ "version": "2.9",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.8.zip",
- "checksum": "9d587d316e16f9b6b014f4cf5ea094270b91a5552f1e29c03da1f978e31313ed",
- "notes": "Ocean heart is more purple. Fingertip mode is removed."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.9.zip",
+ "checksum": "b9a638b4584917bc64e93575971208c4ae18ca10c24bec4ea2cd17194379591a",
+ "notes": "Ocean heart is a deeper purple."
 }
