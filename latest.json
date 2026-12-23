@@ -1,7 +1,7 @@
 {
- "version": "2.7",
+ "version": "2.8",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.7.zip",
- "checksum": "3979708989c0327aaafac8fea637c83bf6ba65d874ab2d7b351accba5686abd0",
- "notes": "Calm is smoother, with the crackle taken out and more reverb."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.8.zip",
+ "checksum": "9d587d316e16f9b6b014f4cf5ea094270b91a5552f1e29c03da1f978e31313ed",
+ "notes": "Ocean heart is more purple. Fingertip mode is removed."
 }
