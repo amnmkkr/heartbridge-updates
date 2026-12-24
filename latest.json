@@ -1,7 +1,7 @@
 {
- "version": "2.11",
+ "version": "2.12",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.11.zip",
- "checksum": "de24922cf80558bc3f5ddba01b82f5707f82cd4ea70ad47ebee5dfe76f9f3a1c",
- "notes": "Calm is rewritten: every note stays in one warm middle zone, nothing dark, nothing sharp."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.12.zip",
+ "checksum": "b892c56608081f05e4d1c41e6f8c3ae21fd0a5e33c3d86805b95e0c0e459bb4b",
+ "notes": "Connecting a watch: the app now finds what is wrong and gives one button to fix it, with steps for every brand."
 }
