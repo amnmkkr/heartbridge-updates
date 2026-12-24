@@ -1,7 +1,7 @@
 {
- "version": "2.10",
+ "version": "2.11",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.10.zip",
- "checksum": "c15e1e3647d9637e4fa1f2ad07427201038f9e255bab456c8bd2c218c899ca33",
- "notes": "Calm: the last bit of sharp high end is softened."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.11.zip",
+ "checksum": "de24922cf80558bc3f5ddba01b82f5707f82cd4ea70ad47ebee5dfe76f9f3a1c",
+ "notes": "Calm is rewritten: every note stays in one warm middle zone, nothing dark, nothing sharp."
 }
