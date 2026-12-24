@@ -1,7 +1,7 @@
 {
- "version": "2.17",
+ "version": "2.18",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.17.zip",
- "checksum": "f076a499aca0f124365d024a925c5ee8cccfac0a7e357da474a64130d7a4b36f",
- "notes": "Slice mode: vertical slices now move through the heart too, like the horizontal ones."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.18.zip",
+ "checksum": "b9adb7697b729dbe4ec08d9c52ca51186dad359585a38a6d5f35f939f6ad066e",
+ "notes": "Your first Calm is back. Pulse is not touched."
 }
