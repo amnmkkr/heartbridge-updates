@@ -1,7 +1,7 @@
 {
- "version": "2.16",
+ "version": "2.17",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.16.zip",
- "checksum": "2a8823e436db72714809fa592401aef81438a12c37290f01fee4cfd354dd44ae",
- "notes": "Slice mode is now a full grid, with vertical lines too."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.17.zip",
+ "checksum": "f076a499aca0f124365d024a925c5ee8cccfac0a7e357da474a64130d7a4b36f",
+ "notes": "Slice mode: vertical slices now move through the heart too, like the horizontal ones."
 }
