@@ -1,7 +1,7 @@
 {
- "version": "2.15",
+ "version": "2.16",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.15.zip",
- "checksum": "8432459b99c23fae47d30fce2815432e6c7258cd6811b3e04a25c916467f9ff6",
- "notes": "Garmin: goes straight to HEARTBRIDGE Live on your watch, no broadcast. Clear steps if it does not start."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.16.zip",
+ "checksum": "2a8823e436db72714809fa592401aef81438a12c37290f01fee4cfd354dd44ae",
+ "notes": "Slice mode is now a full grid, with vertical lines too."
 }
