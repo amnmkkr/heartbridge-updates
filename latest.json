@@ -1,7 +1,7 @@
 {
- "version": "2.12",
+ "version": "2.13",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.12.zip",
- "checksum": "b892c56608081f05e4d1c41e6f8c3ae21fd0a5e33c3d86805b95e0c0e459bb4b",
- "notes": "Connecting a watch: the app now finds what is wrong and gives one button to fix it, with steps for every brand."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.13.zip",
+ "checksum": "1aa996ed40c5527b2abb25ef0fceec69cea1e000dac64bcf2e8e0dabf75582e4",
+ "notes": "Goes straight to your own watch, clearer help if it does not connect. This test version sends its log by itself after a problem."
 }
