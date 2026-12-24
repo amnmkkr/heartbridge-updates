@@ -1,7 +1,7 @@
 {
- "version": "2.14",
+ "version": "2.15",
  "shell": 1,
- "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.14.zip",
- "checksum": "cef88e99bbbc43eee02f4ce2edea812bd6626f0332cc893749951345dcd68ec5",
- "notes": "Fewer false alarms in the log. Ready for Garmin without broadcast: that part needs the new install file from Claude."
+ "url": "https://raw.githubusercontent.com/amnmkkr/heartbridge-updates/main/app-2.15.zip",
+ "checksum": "8432459b99c23fae47d30fce2815432e6c7258cd6811b3e04a25c916467f9ff6",
+ "notes": "Garmin: goes straight to HEARTBRIDGE Live on your watch, no broadcast. Clear steps if it does not start."
 }
